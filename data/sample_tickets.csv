@@ -1,0 +1,11 @@
+ticket_id,created_at,resolved_at,priority,category,status,assignee
+T001,2026-12-01T09:00:00,2026-12-01T11:30:00,P1,Network,resolved,alex
+T002,2026-12-01T10:00:00,2026-12-01T19:00:00,P2,Account,resolved,sam
+T003,2026-12-02T08:15:00,2026-12-03T07:15:00,P3,Software,resolved,alex
+T004,2026-12-02T13:00:00,,P2,Hardware,open,sam
+T005,2026-12-03T09:30:00,2026-12-03T12:00:00,P1,Network,resolved,priya
+T006,2026-12-03T14:00:00,2026-12-06T14:00:00,P4,Software,resolved,priya
+T007,2026-12-04T09:00:00,2026-12-04T10:00:00,P3,Account,resolved,sam
+T008,2026-12-04T11:00:00,,P1,Network,open,alex
+T009,2026-12-05T08:00:00,2026-12-05T20:00:00,P2,Hardware,resolved,priya
+T010,2026-12-05T15:00:00,2026-12-07T15:00:00,P3,Software,resolved,sam
