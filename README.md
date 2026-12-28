@@ -30,3 +30,6 @@ python3 -m unittest discover -s tests -v
 ## Skills demonstrated
 Python CSV/datetime parsing, data aggregation, SLA metrics, JSON/Markdown
 reporting, CLI design, unit testing.
+
+## Status (Dec 28, 2026)
+Local demo project with synthetic data; not deployed anywhere. Unit tests verified locally Dec 28, 2026: 3/3 pass (`python3 -m unittest discover -s tests -v`). GitHub Actions CI workflow (`.github/workflows/ci.yml`) added Dec 28; first GitHub run pending push.
